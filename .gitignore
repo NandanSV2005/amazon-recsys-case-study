@@ -1,0 +1,6 @@
+# Dataset is large - download it from Kaggle instead of committing it
+Reviews.csv
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
